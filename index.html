@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Marketplace</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+    }
+
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .search-bar {
+      flex: 1;
+      margin: 0 20px;
+    }
+
+    .search-bar input {
+      width: 100%;
+      padding: 8px;
+      border-radius: 5px;
+      border: none;
+    }
+
+    .sell-btn {
+      background: #27ae60;
+      border: none;
+      padding: 10px 15px;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    nav {
+      background: #34495e;
+      padding: 10px;
+      color: white;
+    }
+
+    .categories {
+      display: flex;
+      gap: 15px;
+      overflow-x: auto;
+    }
+
+    .categories div {
+      cursor: pointer;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .product {
+      background: white;
+      padding: 10px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .product h3 {
+      margin: 10px 0 5px;
+    }
+
+    .product p {
+      color: #555;
+    }
+
+    .buy-btn {
+      background: #2980b9;
+      color: white;
+      border: none;
+      padding: 8px;
+      border-radius: 5px;
+      cursor: pointer;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">MyMarket</div>
+  <div class="search-bar">
+    <input type="text" placeholder="Search for items...">
+  </div>
+  <button class="sell-btn">Sell</button>
+</header>
+
+<nav>
+  <div class="categories">
+    <div>All</div>
+    <div>Electronics</div>
+    <div>Clothing</div>
+    <div>Home</div>
+    <div>Cars</div>
+    <div>Gaming</div>
+  </div>
+</nav>
+
+<div class="container">
+  <h2>Items for Sale</h2>
+  <div class="products">
+    <div class="product">
+      <img src="https://via.placeholder.com/200" alt="item">
+      <h3>Item Name</h3>
+      <p>$50</p>
+      <button class="buy-btn">Buy</button>
+    </div>
+
+    <div class="product">
+      <img src="https://via.placeholder.com/200" alt="item">
+      <h3>Item Name</h3>
+      <p>$80</p>
+      <button class="buy-btn">Buy</button>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
